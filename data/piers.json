@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "city": "Санкт-Петербург",
+    "center": [59.9398, 30.3146],
+    "updated": "2026-05-23",
+    "note": "Координаты проставлены по адресам набережных. На проде уточняются геокодером Яндекса. UTM-метки добавляются к ссылкам при публикации."
+  },
+  "landmarks": [
+    { "name": "Эрмитаж / Зимний дворец", "coords": [59.9398, 30.3146], "kind": "culture" },
+    { "name": "Исаакиевский собор", "coords": [59.9342, 30.3061], "kind": "culture" },
+    { "name": "Петропавловская крепость", "coords": [59.9500, 30.3167], "kind": "culture" },
+    { "name": "Спас на Крови", "coords": [59.9400, 30.3289], "kind": "culture" },
+    { "name": "Стрелка Васильевского острова", "coords": [59.9444, 30.3061], "kind": "culture" },
+    { "name": "Адмиралтейство", "coords": [59.9387, 30.3089], "kind": "culture" },
+    { "name": "Медный всадник", "coords": [59.9363, 30.3022], "kind": "culture" }
+  ],
+  "piers": [
+    {
+      "id": "fontanka-121",
+      "name": "Причал на наб. Фонтанки, 121 («Нева-Кронверк»)",
+      "category": "teplohod",
+      "coords": [59.9176, 30.3196],
+      "metro": "Сенная площадь / Технологический институт",
+      "actions": [
+        { "title": "Дневные прогулки по рекам и каналам", "discount": 65, "tags": ["day", "tour", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/dnevnye-progulki-na-teplohode-po-rekam-i-kanalam-so-skidkoj-do-77/" },
+        { "title": "Ночная прогулка с видом на разводные мосты", "discount": 55, "tags": ["night", "tour", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/nochnye-progulki-na-teplohode-po-rekam-i-kanalam-so-skidkoj-55/" }
+      ]
+    },
+    {
+      "id": "english-28",
+      "name": "Причал на Английской набережной, 28",
+      "category": "teplohod",
+      "coords": [59.9329, 30.2944],
+      "metro": "Адмиралтейская",
+      "actions": [
+        { "title": "Большое петербургское кольцо вокруг Васильевского острова", "discount": 67, "tags": ["day", "music", "gulf", "double"], "url": "https://gorbilet.ru/spb/actions/morskoj-kruiz-bolshoe-peterburgskoe-koltso-na-fone-stalnyh-korablej-so-skidkoj-do/" },
+        { "title": "«Морской фасад и разводные мосты» с экскурсией и живой музыкой", "discount": 72, "tags": ["night", "music", "gulf", "double"], "url": "https://gorbilet.ru/spb/actions/bolshaja-nochnaja-progulka-v-teplom-salone-teplohoda-megapolis-i-razvodnye-mosty-s-ekskursiej-i-zhivoj-muzykoj-so-skidkoj-do-66/" },
+        { "title": "«Золотые часы Петербурга» — круиз на закате с живой музыкой", "discount": 67, "tags": ["sunset", "music", "gulf", "double"], "url": "https://gorbilet.ru/spb/actions/vechernjaja-progulka-na-dvuhpalubnom-teplohode-neva-kontsert-so-skidkoj-do/" }
+      ]
+    },
+    {
+      "id": "makarova-28",
+      "name": "Причал №2 на набережной Макарова, 28",
+      "category": "teplohod",
+      "coords": [59.9472, 30.2872],
+      "metro": "Спортивная",
+      "actions": [
+        { "title": "«Просторы Невы» — премиум-теплоход с выходом в Финский залив", "discount": 66, "tags": ["day", "tour", "gulf", "double"], "url": "https://gorbilet.ru/spb/actions/dnevnaja-progulka-na-dvuhpalubnom-teplohode-zvezda-nevy-so-skidkoj-do-77/" },
+        { "title": "Ночная прогулка «Город Белых ночей»", "discount": 67, "tags": ["night", "tour", "canals", "double"], "url": "https://gorbilet.ru/spb/actions/nochnaja-progulka-gorod-belyh-nochej-v-salone-dvuhpalubnogo-teplohoda-so-skidkoj-do-67/" },
+        { "title": "Панорамный круиз по Финскому заливу на закате с саксофоном", "discount": 43, "tags": ["sunset", "music", "gulf", "double"], "url": "https://gorbilet.ru/spb/actions/panoramnyj-kruiz-po-finskomu-zalivu-na-zakate-na-dvuhpalubnom-teplohode-s-saksofonom-so-skidkoj/" }
+      ]
+    },
+    {
+      "id": "universitetskaya-13",
+      "name": "Причал на Университетской набережной, 13",
+      "category": "teplohod",
+      "coords": [59.9402, 30.2989],
+      "metro": "Василеостровская",
+      "actions": [
+        { "title": "«Вся Нева» — прогулка на эксклюзивном двухпалубном теплоходе", "discount": 59, "tags": ["day", "tour", "canals", "double"], "url": "https://gorbilet.ru/spb/actions/vsja-neva-progulka-na-ekskljuzivnom-dvuhpalubnom-teplohode-so-skidkoj-50/" },
+        { "title": "«Романтика Невы» — вечерняя прогулка с саксофонистом", "discount": 56, "tags": ["sunset", "music", "canals", "double"], "url": "https://gorbilet.ru/spb/actions/romantika-nevy-vechernjaja-progulka-na-dvuhpalubnom-teplohode-s-saksofonistom/" },
+        { "title": "«Огни ночного Петербурга» с саксофонистом", "discount": 60, "tags": ["night", "music", "canals", "double"], "url": "https://gorbilet.ru/spb/actions/ogni-nochnogo-peterburga-progulka-na-dvuhpalubnom-teplohode-s-saksofonistom/" }
+      ]
+    },
+    {
+      "id": "english-54",
+      "name": "Причал на Английской набережной, 54",
+      "category": "teplohod",
+      "coords": [59.9305, 30.2872],
+      "metro": "Адмиралтейская",
+      "actions": [
+        { "title": "Петровский вояж — Нева и Финский залив", "discount": 63, "tags": ["day", "tour", "gulf", "double"], "url": "https://gorbilet.ru/spb/actions/obzornaja-ekskursija-po-tsentru-peterburga-na-dvuhpalubnom-teplohode-so-skidkoj-65/" },
+        { "title": "Вечерняя прогулка «От сердца города к морю» с экскурсией", "discount": 56, "tags": ["sunset", "tour", "gulf", "double"], "url": "https://gorbilet.ru/spb/actions/vechernjaja-progulka-po-tsentru-peterburga-na-dvuhpalubnom-teplohode-so-skidkoj-46/" }
+      ]
+    },
+    {
+      "id": "siniy-most",
+      "name": "Причал «У Синего моста»",
+      "category": "teplohod",
+      "coords": [59.9335, 30.3081],
+      "metro": "Адмиралтейская / Сенная площадь",
+      "actions": [
+        { "title": "Дневные прогулки на однопалубном теплоходе по рекам и каналам", "discount": 50, "tags": ["day", "tour", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/dnevnye-progulki-na-odnopalubnom-teplohode-so-skidkoj-do-62/" },
+        { "title": "«Петербургская ночь и развод мостов»", "discount": 50, "tags": ["night", "tour", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/progulka-na-teplohode-peterburgskaja-noch-i-razvod-mostov-so-skidkoj-do-50/" }
+      ]
+    },
+    {
+      "id": "moyka-26",
+      "name": "Причал на набережной Мойки, 26 («Нептун»)",
+      "category": "teplohod",
+      "coords": [59.9395, 30.3206],
+      "metro": "Невский проспект",
+      "actions": [
+        { "title": "Дневные прогулки на теплоходе", "discount": 50, "tags": ["day", "tour", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/dnevnye-progulki-na-teplohode/" }
+      ]
+    },
+    {
+      "id": "fontanka-34",
+      "name": "Причал «Набережная Фонтанки, 34»",
+      "category": "teplohod",
+      "coords": [59.9359, 30.3431],
+      "metro": "Гостиный двор / Маяковская",
+      "actions": [
+        { "title": "Дневная экскурсия «От Фонтанки до Невы»", "discount": 59, "tags": ["day", "tour", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/dnevnaja-ekskursija-severnaja-venetsija-na-teplohode-so-skidkoj-50/" }
+      ]
+    },
+    {
+      "id": "petrovskaya",
+      "name": "Причал на Петровской набережной",
+      "category": "teplohod",
+      "coords": [59.9544, 30.3275],
+      "metro": "Горьковская",
+      "actions": [
+        { "title": "Большое петербургское кольцо с живой музыкой", "discount": 67, "tags": ["day", "music", "gulf", "double"], "url": "https://gorbilet.ru/spb/actions/morskoj-kruiz-bolshoe-peterburgskoe-koltso-na-fone-stalnyh-korablej-so-skidkoj-do/" },
+        { "title": "«Дневной вояж на просторы Финского залива»", "discount": 60, "tags": ["day", "tour", "gulf", "double"], "url": "https://gorbilet.ru/spb/actions/ekskursija-paradnaja-neva-s-vyhodom-v-finskij-zaliv-na-dvuhpalubnom-teplohode-so-skidkoj-do-61/" },
+        { "title": "«Музыкальный круиз на закат»", "discount": 58, "tags": ["sunset", "music", "canals", "double"], "url": "https://gorbilet.ru/spb/actions/vechernjaja-ekskursija-dzhaz-nad-nevoj-na-dvuhpalubnom-teplohode-so-skidkoj-do-55/" }
+      ]
+    },
+    {
+      "id": "kunstkamera",
+      "name": "Причал «Кунсткамера»",
+      "category": "teplohod",
+      "coords": [59.9415, 30.3046],
+      "metro": "Адмиралтейская / Спортивная",
+      "actions": [
+        { "title": "Водная экскурсия «Северная Венеция» по рекам и каналам", "discount": 51, "tags": ["day", "tour", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/vodnaja-ekskursija-severnaja-venetsija-so-skidkoj-do-50/" }
+      ]
+    },
+    {
+      "id": "nevskie-vorota",
+      "name": "Причал «Невские ворота» у Петропавловской крепости",
+      "category": "teplohod",
+      "coords": [59.9505, 30.3158],
+      "metro": "Горьковская",
+      "actions": [
+        { "title": "Водная экскурсия «Северная Венеция»", "discount": 51, "tags": ["day", "tour", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/vodnaja-ekskursija-severnaja-venetsija-so-skidkoj-do-50/" },
+        { "title": "Речная прогулка «Полуденный выстрел» от Петропавловки", "discount": 30, "tags": ["day", "tour", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/rechnaja-progulka-poludennyj-vystrel-na-odnopalubnom-teplohode/" }
+      ]
+    },
+    {
+      "id": "admiralteystvo-lvy",
+      "name": "Причал у Адмиралтейства «Спуск со львами»",
+      "category": "teplohod",
+      "coords": [59.9358, 30.3019],
+      "metro": "Адмиралтейская",
+      "actions": [
+        { "title": "Водная экскурсия «Северная Венеция»", "discount": 51, "tags": ["day", "tour", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/vodnaja-ekskursija-severnaja-venetsija-so-skidkoj-do-50/" }
+      ]
+    },
+    {
+      "id": "kronverk-most",
+      "name": "Причал у Кронверкского моста («Северная Венеция»)",
+      "category": "teplohod",
+      "coords": [59.9525, 30.3142],
+      "metro": "Горьковская",
+      "actions": [
+        { "title": "Прогулки от Петропавловской крепости", "discount": 27, "tags": ["day", "tour", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/dnevnye-progulki-po-rekam-i-kanalam-ot-petropavlovskoj-kreposti-so-skidkoj-do-70/" },
+        { "title": "Утренние прогулки от Петропавловской крепости", "discount": 55, "tags": ["day", "tour", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/progulki-po-rekam-i-kanalam-ot-petropavlovskoj-kreposti/" }
+      ]
+    },
+    {
+      "id": "fontanka-71",
+      "name": "Причал на набережной Фонтанки, 71",
+      "category": "teplohod",
+      "coords": [59.9310, 30.3389],
+      "metro": "Гостиный двор / Сенная площадь",
+      "actions": [
+        { "title": "Дневные прогулки «Реки и каналы Петербурга»", "discount": 41, "tags": ["day", "tour", "canals", "single"], "url": "https://gorbilet.ru/search/?query=%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B3%D1%83%D0%BB%D0%BA%D0%B8+%D0%A0%D0%B5%D0%BA%D0%B8+%D0%B8+%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D1%8B" }
+      ]
+    },
+    {
+      "id": "maloohtinskaya-61",
+      "name": "Причал на Малоохтинской набережной, 61",
+      "category": "teplohod",
+      "coords": [59.9298, 30.4047],
+      "metro": "Новочеркасская",
+      "actions": [
+        { "title": "«5 мостов музыки» — круиз под разводными мостами на люкс-теплоходе", "discount": 60, "tags": ["night", "music", "canals", "double"], "url": "https://gorbilet.ru/spb/actions/muzykalnyj-kruiz-pod-razvodnymi-mostami-na-ljuks-teplohode-so-skidkoj-57/" }
+      ]
+    },
+    {
+      "id": "sinopskaya-28",
+      "name": "Причал на Синопской набережной, 28",
+      "category": "teplohod",
+      "coords": [59.9263, 30.3877],
+      "metro": "Площадь Александра Невского",
+      "actions": [
+        { "title": "«5 мостов музыки» — круиз под разводными мостами на люкс-теплоходе", "discount": 60, "tags": ["night", "music", "canals", "double"], "url": "https://gorbilet.ru/spb/actions/muzykalnyj-kruiz-pod-razvodnymi-mostami-na-ljuks-teplohode-so-skidkoj-57/" }
+      ]
+    },
+    {
+      "id": "admiralteyskaya-8",
+      "name": "Причал «Адмиралтейская наб., 8»",
+      "category": "teplohod",
+      "coords": [59.9370, 30.3083],
+      "metro": "Адмиралтейская",
+      "actions": [
+        { "title": "Экскурсия «Петербург с воды» по рекам и каналам", "discount": 44, "tags": ["day", "tour", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/ekskursija-na-teplohode-po-rekam-i-kanalam-severnaja-venetsija-so-skidkoj-do-50/" },
+        { "title": "Экскурсия «Северные острова» по Финскому заливу", "discount": 34, "tags": ["day", "tour", "gulf", "double"], "url": "https://gorbilet.ru/spb/actions/ekskursija-severnye-ostrova-na-teplohode-po-finskomu-zalivu-so-skidkoj-do-47/" }
+      ]
+    },
+    {
+      "id": "dvortsovaya-18",
+      "name": "Причал №4 на Дворцовой набережной, 18",
+      "category": "teplohod",
+      "coords": [59.9425, 30.3175],
+      "metro": "Невский проспект / Гостиный двор",
+      "actions": [
+        { "title": "Вечерняя прогулка «От сердца города к морю» с экскурсией", "discount": 56, "tags": ["sunset", "tour", "gulf", "double"], "url": "https://gorbilet.ru/spb/actions/vechernjaja-progulka-po-tsentru-peterburga-na-dvuhpalubnom-teplohode-so-skidkoj-46/" },
+        { "title": "Музыкальный теплоход — вечерняя прогулка с выходом в Финский залив", "discount": 50, "tags": ["sunset", "music", "gulf", "double"], "url": "https://gorbilet.ru/spb/actions/vechernie-muzykalnye-progulki-po-neve-na-dvuhpalubnom-teplohode-so-skidkoj-50/" },
+        { "title": "Музыкальный теплоход — ночные прогулки «Разводные мосты»", "discount": 50, "tags": ["night", "music", "canals", "double"], "url": "https://gorbilet.ru/spb/actions/vechernie-i-nochnye-muzykalnye-progulki-po-neve-i-finskomu-zalivu-so-skidkoj-do-50/" }
+      ]
+    },
+
+    {
+      "id": "griboedova-54",
+      "name": "Причал на наб. канала Грибоедова, 54",
+      "category": "kater",
+      "coords": [59.9281, 30.3164],
+      "metro": "Сенная площадь",
+      "actions": [
+        { "title": "Аренда катера «Счастье» с капитаном", "discount": 30, "tags": ["day", "any", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/arenda-katera-schaste-s-kapitanom/" }
+      ]
+    },
+    {
+      "id": "lopuhinsky",
+      "name": "Яхт-клуб у Лопухинского сада",
+      "category": "kater",
+      "coords": [59.9712, 30.3036],
+      "metro": "Петроградская / Чёрная речка",
+      "actions": [
+        { "title": "Аренда катера «Лови лето»", "discount": 22, "tags": ["day", "any", "gulf", "single"], "url": "https://gorbilet.ru/spb/actions/arenda-katera-lovi-leto-so-skidkoj/" }
+      ]
+    },
+    {
+      "id": "griboedova-73",
+      "name": "Причал на наб. канала Грибоедова, 73",
+      "category": "kater",
+      "coords": [59.9264, 30.3098],
+      "metro": "Сенная площадь / Садовая",
+      "actions": [
+        { "title": "Аренда катера «Сабай» с капитаном", "discount": 32, "tags": ["day", "any", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/arenda-katera-sabaj-so-skidkoj-24/" },
+        { "title": "Аренда катера «Ода» с капитаном", "discount": 41, "tags": ["day", "any", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/arenda-katera-s-kapitanom/" },
+        { "title": "Аренда катера «Лоррет» с капитаном", "discount": 32, "tags": ["day", "any", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/arenda-katera-lorett-s-kapitanom/" }
+      ]
+    },
+    {
+      "id": "spb-yacht-club",
+      "name": "Санкт-Петербургский речной яхт-клуб",
+      "category": "kater",
+      "coords": [59.9836, 30.2342],
+      "metro": "Старая Деревня",
+      "actions": [
+        { "title": "Аренда катера «Флай» с капитаном", "discount": 33, "tags": ["day", "any", "gulf", "single"], "url": "https://gorbilet.ru/spb/actions/arenda-katera-flaj-s-kapitanom/" },
+        { "title": "Аренда катера премиум-класса «Маркиза»", "discount": 21, "tags": ["day", "any", "gulf", "single"], "url": "https://gorbilet.ru/spb/actions/arenda-katera-premium-klassa-markiza-s-kapitanom-so-skidkoj/" }
+      ]
+    },
+    {
+      "id": "rimskogo-korsakova-24",
+      "name": "Причал на проспекте Римского-Корсакова, 24",
+      "category": "kater",
+      "coords": [59.9214, 30.2967],
+      "metro": "Садовая / Сенная площадь",
+      "actions": [
+        { "title": "Аренда катера «Антураж» с капитаном", "discount": 20, "tags": ["day", "any", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/arenda-katera-anturazh-s-kapitanom/" },
+        { "title": "Аренда катера «Одиссей» с капитаном", "discount": 23, "tags": ["day", "any", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/arenda-katera-odissej-s-kapitanom/" }
+      ]
+    },
+    {
+      "id": "konushennoe",
+      "name": "Причал «Конюшенное ведомство» / «Летний сад»",
+      "category": "kater",
+      "coords": [59.9430, 30.3275],
+      "metro": "Невский проспект / Гостиный двор",
+      "actions": [
+        { "title": "Речная прогулка на катамаране «Шмель» с капитаном", "discount": 35, "tags": ["day", "any", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/rechnaja-progulka-na-katamarane-shmel-s-kapitanom/" }
+      ]
+    },
+    {
+      "id": "fontanka-150",
+      "name": "Причал на набережной Фонтанки, 150",
+      "category": "kater",
+      "coords": [59.9181, 30.2964],
+      "metro": "Технологический институт",
+      "actions": [
+        { "title": "Аренда катера Bryant 212 с капитаном", "discount": 20, "tags": ["day", "any", "canals", "single"], "url": "https://gorbilet.ru/spb/actions/arenda-katera-bryant-212-s-kapitanom/" }
+      ]
+    },
+    {
+      "id": "zhdanovskaya-2a",
+      "name": "Причал на Ждановской набережной, 2А",
+      "category": "kater",
+      "coords": [59.9555, 30.2864],
+      "metro": "Спортивная",
+      "actions": [
+        { "title": "Аренда катера «Катюша» с капитаном", "discount": 30, "tags": ["day", "any", "gulf", "single"], "url": "https://gorbilet.ru/spb/actions/arenda-katera-s-kapitanom-so-skidkoj-do-36/" },
+        { "title": "Аренда катера Larson 210 с капитаном", "discount": 38, "tags": ["day", "any", "gulf", "single"], "url": "https://gorbilet.ru/spb/actions/arenda-katera-larson-210-s-kapitanom-so-skidkoj-do-38/" }
+      ]
+    },
+
+    {
+      "id": "dvortsovaya-38-meteor",
+      "name": "Причал на Дворцовой набережной, 38 (Эрмитаж Нижний)",
+      "category": "meteor",
+      "coords": [59.9420, 30.3164],
+      "metro": "Адмиралтейская",
+      "actions": [
+        { "title": "Поездка в Петергоф на «Метеоре»", "discount": 25, "tags": ["day", "any", "gulf", "single"], "url": "https://gorbilet.ru/spb/actions/poezdka-v-petergof-na-bystrohodnom-teplohode-meteor-ju983m6i/" },
+        { "title": "«Метеор» по Неве — городская регулярная линия", "discount": 0, "tags": ["day", "any", "gulf", "single"], "url": "https://gorbilet.ru/spb/actions/poezdka-na-meteore-po-neve-gorodskaja-reguljarnaja-linija-ot-prichala-ermitazh-nizhnij/" }
+      ]
+    },
+    {
+      "id": "dvortsovaya-pristan-meteor",
+      "name": "Причал «Дворцовая пристань» / «Сенатская пристань»",
+      "category": "meteor",
+      "coords": [59.9381, 30.3036],
+      "metro": "Адмиралтейская",
+      "actions": [
+        { "title": "Скоростной катамаран «Котлин» в Кронштадт", "discount": 0, "tags": ["day", "any", "gulf", "single"], "url": "https://gorbilet.ru/spb/actions/poezdka-na-skorostnom-katamarane-kotlin-iz-sankt-peterburga-v-ostrov-fortov/" },
+        { "title": "Скоростное судно в Петергоф", "discount": 0, "tags": ["day", "any", "gulf", "single"], "url": "https://gorbilet.ru/spb/actions/progulka-na-skorostnom-sudne-iz-sankt-peterburga-v-petergof/" }
+      ]
+    },
+    {
+      "id": "rechnoy-vokzal-meteor",
+      "name": "Речной вокзал",
+      "category": "meteor",
+      "coords": [59.8714, 30.4356],
+      "metro": "Пролетарская / Рыбацкое",
+      "actions": [
+        { "title": "«Метеор» по Неве — городская регулярная линия от Речного вокзала", "discount": 0, "tags": ["day", "any", "gulf", "single"], "url": "https://gorbilet.ru/spb/actions/poezdka-na-meteore-po-neve-gorodskaja-reguljarnaja-linija/" }
+      ]
+    }
+  ]
+}
